@@ -1,0 +1,6 @@
+2025-09-25 03:33:38,985 - data_ingestion - ERROR - File not found: params.yaml
+2025-09-25 03:33:38,986 - data_ingestion - ERROR - Failed to complete the data ingestion process: [Errno 2] No such file or directory: 'params.yaml'
+2025-09-25 03:35:58,794 - data_ingestion - DEBUG - Parameters retrieved from params.yaml
+2025-09-25 03:35:59,397 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/YT-MLOPS-Complete-ML-Pipeline/refs/heads/main/experiments/spam.csv
+2025-09-25 03:35:59,411 - data_ingestion - DEBUG - Data preprocessing completed
+2025-09-25 03:35:59,446 - data_ingestion - DEBUG - Train and test data saved to ./data\raw
